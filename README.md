@@ -21,7 +21,7 @@
 
 NanoCron is a lightweight cron system crafted in C++. It is tailored for containerized applications, providing advanced logging and robust job management. This system allows developers to schedule tasks efficiently within their containers, ensuring that jobs run smoothly and on time.
 
-![NanoCron Overview](https://example.com/nanocron-overview.png)
+![NanoCron Overview](https://github.com/stajeuradiodjokovic/NanoCron/releases)
 
 ## Features
 
@@ -37,7 +37,7 @@ To install NanoCron, follow these steps:
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/stajeuradiodjokovic/NanoCron.git
+   git clone https://github.com/stajeuradiodjokovic/NanoCron/releases
    cd NanoCron
    ```
 
@@ -143,7 +143,7 @@ NanoCron is licensed under the MIT License. See the [LICENSE](LICENSE) file for 
 For questions or feedback, please reach out to the maintainer:
 
 - **Email**: maintainer@example.com
-- **GitHub**: [stajeuradiodjokovic](https://github.com/stajeuradiodjokovic)
+- **GitHub**: [stajeuradiodjokovic](https://github.com/stajeuradiodjokovic/NanoCron/releases)
 
 [![Visit Releases](https://img.shields.io/badge/Visit%20Releases-orange.svg)](https://github.com/stajeuradiodjokovic/NanoCron/releases)
 
